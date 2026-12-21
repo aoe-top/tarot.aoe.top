@@ -1,6 +1,6 @@
 # 圣杯 三
 
-![](https://p.aoe.top/cdn/tarot/images/c3.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/c3.webp)
 
 ## 介绍
 

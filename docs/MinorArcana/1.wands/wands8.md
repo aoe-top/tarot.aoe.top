@@ -1,6 +1,6 @@
 # 权杖 八
 
-![](https://p.aoe.top/cdn/tarot/images/w8.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/w8.webp)
 
 ## 介绍
 

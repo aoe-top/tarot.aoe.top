@@ -1,6 +1,6 @@
 # 宝剑 六
 
-![](https://p.aoe.top/cdn/tarot/images/s6.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/s6.webp)
 
 ## 介绍
 

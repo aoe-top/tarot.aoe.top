@@ -1,6 +1,6 @@
 # 圣杯 五
 
-![](https://p.aoe.top/cdn/tarot/images/c5.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/c5.webp)
 
 ## 介绍
 

@@ -1,6 +1,6 @@
 # 圣杯 六
 
-![](https://p.aoe.top/cdn/tarot/images/c6.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/c6.webp)
 
 ## 介绍
 

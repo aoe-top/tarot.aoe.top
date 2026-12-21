@@ -1,6 +1,6 @@
 # 星币 五
 
-![](https://p.aoe.top/cdn/tarot/images/p5.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/p5.webp)
 
 ## 介绍
 风雪交加，一对衣衫褴褛的乞丐夫妻蹒跚而行，象征着物质与精神，从卵翼的教堂前经过，却视而不见。图中柱着双拐的乞丐象征着疾病与困厄。此牌也象征着不渝的爱情，像图中处于贫困中依心心相印的爱侣，在雪窖冰天中，给人一丝丝的暖和。

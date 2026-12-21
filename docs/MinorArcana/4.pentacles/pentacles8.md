@@ -1,6 +1,6 @@
 # 星币 八
 
-![](https://p.aoe.top/cdn/tarot/images/p8.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/p8.webp)
 
 ## 介绍
 图中一名男子正专注的执锤雕刻星币，显然，他已经干了很长时间了，已经完成了七枚，第八枚眼看也快完成了。他为了能更专注的工作，搬离了背后远处的城镇，以便能更集中留意力。星币八象征着勤奋工作，注重细节。

@@ -1,6 +1,6 @@
 # 星币 侍从
 
-![](https://p.aoe.top/cdn/tarot/images/p11.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/p11.webp)
 
 ## 介绍
 

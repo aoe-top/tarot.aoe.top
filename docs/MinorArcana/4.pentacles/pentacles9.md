@@ -1,6 +1,6 @@
 # 星币 九
 
-![](https://p.aoe.top/cdn/tarot/images/p9.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/p9.webp)
 
 ## 介绍
 

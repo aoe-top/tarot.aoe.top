@@ -1,6 +1,6 @@
 # 星币 一
 
-![](https://p.aoe.top/cdn/tarot/images/p1.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/p1.webp)
 
 ## 介绍
 云端中伸出一只捧着金币的手，金币在这里代表人间最实际的东西，包括金钱，财富与身体等。下面是花草繁盛的庭院，暗示着星币首牌不只有关物质，也可以延伸到精神层面星币首牌象征富足与安全，也象征着享乐与颓废。
