@@ -1,6 +1,6 @@
 # 圣杯 二
 
-![](https://p.aoe.top/cdn/tarot/images/c2.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/c2.webp)
 
 ## 介绍
 

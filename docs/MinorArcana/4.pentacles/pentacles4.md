@@ -1,6 +1,6 @@
 # 星币 四
 
-![](https://p.aoe.top/cdn/tarot/images/p4.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/p4.webp)
 
 ## 介绍
 图中的男人，从衣着上看，地位显赫。他头顶一枚金币，脚踩两枚金币,怀抱一枚金币，他屁股下坐的箱子里，说不定还有多少枚金币。从表情上看，他很紧张，很明显，他怕失去任何一丁点财产。从物质面上而言他是有富的，但他孤零零的阔别于城堡里的人们之外，可以看出，在精神层面上，他是一贫如洗的。星币四频繁代表物质生活上的充足与稳定，以及精神层面上的空虚。

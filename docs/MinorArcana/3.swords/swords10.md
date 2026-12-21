@@ -1,6 +1,6 @@
 # 宝剑 十
 
-![](https://p.aoe.top/cdn/tarot/images/s10.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/s10.webp)
 
 ## 介绍
 

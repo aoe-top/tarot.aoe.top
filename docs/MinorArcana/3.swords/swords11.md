@@ -1,6 +1,6 @@
 # 宝剑 侍从
 
-![](https://p.aoe.top/cdn/tarot/images/s11.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/s11.webp)
 
 ## 介绍
 

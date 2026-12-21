@@ -1,6 +1,6 @@
 # 圣杯 九
 
-![](https://p.aoe.top/cdn/tarot/images/c9.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/c9.webp)
 
 ## 介绍
 

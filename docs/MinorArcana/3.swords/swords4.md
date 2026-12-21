@@ -1,6 +1,6 @@
 # 宝剑 四
 
-![](https://p.aoe.top/cdn/tarot/images/s4.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/s4.webp)
 
 ## 介绍
 一个男人正在吊挂的三把剑的下方安静的休息，男人的身边还有一把剑，他随时可以起身行动。此牌较其他宝剑牌的画面安宁祥和，它通常是消极不动的状态。但并非全然无为，而是在休息的过程中积蓄精力，暂停手头事物 ，计划下一步动向。等他预备完毕，随时会一跃而起，继续他的未完事业 。休息是为了更好的工作是这幅牌的主要牌义。

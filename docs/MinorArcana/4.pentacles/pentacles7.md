@@ -1,6 +1,6 @@
 # 星币 七
 
-![](https://p.aoe.top/cdn/tarot/images/p7.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/p7.webp)
 
 ## 介绍
 

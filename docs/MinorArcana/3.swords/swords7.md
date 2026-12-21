@@ -1,6 +1,6 @@
 # 宝剑 七
 
-![](https://p.aoe.top/cdn/tarot/images/s7.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/s7.webp)
 
 ## 介绍
 

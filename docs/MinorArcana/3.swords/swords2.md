@@ -1,6 +1,6 @@
 # 宝剑 二
 
-![](https://p.aoe.top/cdn/tarot/images/s2.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/s2.webp)
 
 ## 介绍
 

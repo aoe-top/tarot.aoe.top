@@ -1,6 +1,6 @@
 # 权杖 四
 
-![](https://p.aoe.top/cdn/tarot/images/w4.webp)
+![](https://cdn.jsdmirror.com/gh/aoe-top/tarot.aoe.top@main/docs/public/tarot/images/w4.webp)
 
 ## 介绍
 
